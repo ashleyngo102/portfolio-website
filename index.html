@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashley Ngo | Portfolio</title>
+    <meta name="description" content="Portfolio of Ashley Ngo, Sales Engineer and AI Solution Specialist at Google, featuring projects like Veneficus, Babel Fish, and Vogon Agent.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;700&family=Reenie+Beanie&family=Caveat:wght@400;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="grid-background" id="main-grid-bg"></div>
+    
+    <header>
+        <nav class="nav-bar" id="top-nav-bar">
+            <div class="nav-brand" id="nav-brand-name"></div>
+            <div class="nav-links" id="nav-links-container">
+                <a href="#about" id="nav-link-about">About</a>
+                <a href="#work" id="nav-link-work">Work</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="desktop-container" id="main-desktop-container">
+        <!-- Hero Section -->
+        <section class="hero-section" id="about">
+            <!-- Centerpiece Ripped Paper Background -->
+            <div class="ripped-paper-strip">
+                <img src="assets/ripped-paper.png" alt="">
+            </div>
+
+            <div class="collage-item signature-wrapper" id="hero-signature">
+                <h1 class="signature-text" id="main-title">Ashley Ngo</h1>
+                <p class="signature-sub" id="main-subtitle">I build intelligent solutions.</p>
+            </div>
+
+            <!-- Terminal Widget -->
+            <div class="collage-item terminal-window" id="hero-terminal">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="term-btn close"></span>
+                        <span class="term-btn minimize"></span>
+                        <span class="term-btn maximize"></span>
+                    </div>
+                    <div class="terminal-title">ashley — zsh</div>
+                </div>
+                <div class="terminal-body" id="terminal-body-content">
+                    <p><span class="prompt">~ $</span> whoami</p>
+                    <p class="response">Ashley Ngo</p>
+                    <p class="response">Sales Engineer / AI Solution Specialist @ Google</p>
+                    <p><span class="prompt">~ $</span> cat skills.txt</p>
+                    <p class="response">Python, TypeScript, Vertex AI, RAG, LLMs, LangChain</p>
+                    <p><span class="prompt">~ $</span> <span class="cursor">_</span></p>
+                </div>
+            </div>
+
+            <!-- ID Badge (Hanging Strap) -->
+            <div class="collage-item id-badge" id="hero-id-badge">
+                <div class="badge-body">
+                    <div class="badge-photo" id="badge-profile-photo">
+                        <div class="photo-placeholder">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        </div>
+                    </div>
+                    <div class="badge-info">
+                        <h2>Ashley Ngo</h2>
+                        <p>AI Solution Specialist</p>
+                        <small>Toronto, CA</small>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tape Asset Example -->
+            <div class="collage-item sticky-note" id="hero-sticky-note">
+                <div class="washi-tape"></div>
+                <p>Driven by human-centered AI and scalable architecture 🚀</p>
+            </div>
+
+            <!-- Matcha Latte -->
+            <div class="collage-item matcha-latte" id="hero-matcha">
+                <img src="assets/real-coffee.png" alt="Coffee">
+            </div>
+
+            <!-- Claw Sticker -->
+            <div class="collage-item claw-sticker" id="hero-claw">
+                <img src="assets/claw_sticker.png" alt="OpenClaw Fan">
+            </div>
+
+            <!-- Potted Plant -->
+            <div class="collage-item plant-pot" id="hero-plant">
+                <img src="assets/real-plant.png" alt="Monstera Plant">
+            </div>
+
+            <!-- Accent Props -->
+            <div class="collage-item prop-pencil" id="hero-pencil">
+                <img src="assets/pencil.png" alt="Pencil">
+            </div>
+        </section>
+
+        <!-- Personal Statement Section -->
+        <section class="personal-statement" id="statement">
+            <div class="statement-inner">
+                <p class="typewriter-text line-1">
+                    I’m an <span class="boxed">AI-native builder</span> and hackathon junkie who loves turning
+                    <svg class="doodle scribble" viewBox="0 0 100 100"><path d="M10,40 C20,20 30,60 40,40 C50,20 60,60 70,40 C80,20 90,60 100,40" fill="none" stroke="black" stroke-width="3" stroke-linecap="round"/></svg>
+                </p>
+                <p class="typewriter-text line-2">
+                    messy ideas into <span class="boxed">fast-shipping products</span> with real business impact.
+                    <svg class="doodle sparkle" viewBox="0 0 100 100"><path d="M50,10 L55,45 L90,50 L55,55 L50,90 L45,55 L10,50 L45,45 Z" fill="none" stroke="black" stroke-width="3"/></svg>
+                </p>
+                <p class="typewriter-text line-3">
+                    From scaling a startup to 1,000+ customers and an exit to launching APIs
+                </p>
+                <p class="typewriter-text line-4">
+                    powering <span class="boxed">$80B+ GMV</span> and building GenAI systems in enterprise environments,
+                    <svg class="doodle lines" viewBox="0 0 100 100"><path d="M30,20 L45,40 M50,20 L50,40 M70,20 L55,40" fill="none" stroke="black" stroke-width="3" stroke-linecap="round"/></svg>
+                </p>
+                <p class="typewriter-text line-5">
+                    I thrive at the intersection of <span class="boxed">scrappy execution</span>, technical depth, and bold ideas.
+                </p>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section class="work-section" id="work">
+            <div class="section-header-wrapper" id="work-header">
+                <h2 class="handwritten-header" id="work-title">Selected Work</h2>
+            </div>
+            
+            <div class="projects-grid" id="projects-grid-container">
+                <!-- Project 1 -->
+                <a href="https://centralized-demo-frontend-305259320718.us-central1.run.app/" target="_blank" class="project-card" id="project-hub">
+                    <div class="polaroid-image">
+                        <img src="assets/image5.png" alt="AI for Marketing Solutions Hub">
+                    </div>
+                    <div class="project-info">
+                        <h3>AI for Marketing Solutions Hub</h3>
+                        <p>Centralized enterprise-grade platform hosting 20+ reusable GenAI marketing solutions.</p>
+                        <div class="tags">
+                            <span>React 18</span>
+                            <span>Vite</span>
+                            <span>Cloud Run</span>
+                            <span>Gemini 1.5 Flash</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 2 -->
+                <a href="https://screencast.googleplex.com/cast/NjE2ODYwOTU1NzU3NzcyOHxhYjQxMmRiZC1kMA" target="_blank" class="project-card" id="project-aimax">
+                    <div class="polaroid-image">
+                        <img src="assets/image1.png" alt="AI Max for Search Demo">
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Max for Search</h3>
+                        <p>Storytelling & Demo initiative to demystify AI Max for Search and optimize search term matching.</p>
+                        <div class="tags">
+                            <span>AI for Search</span>
+                            <span>Semantic Matching</span>
+                            <span>URL Expansion</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 3 -->
+                <a href="https://screencast.googleplex.com/cast/NTgyNDA0OTkzMzQ1MTI2NHw0NWMxMjAxYS0xOQ#detail=annotations" target="_blank" class="project-card" id="project-veneficus">
+                    <div class="polaroid-image">
+                        <img src="assets/image2.png" alt="Veneficus OS">
+                    </div>
+                    <div class="project-info">
+                        <h3>Veneficus</h3>
+                        <p>Strategic Intelligence Operating System - Multi-agent orchestration platform.</p>
+                        <div class="tags">
+                            <span>React 18</span>
+                            <span>Vite</span>
+                            <span>Tailwind CSS</span>
+                            <span>Gemini 1.5 Flash</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 4 -->
+                <a href="https://serve-dot-zipline.googleplex.com/hosting/14584649-1b30-4657-9df3-ea77030f0a07/" target="_blank" class="project-card" id="project-babelfish">
+                    <div class="polaroid-image">
+                        <img src="assets/image3.png" alt="Babel Fish Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>Babel Fish</h3>
+                        <p>AI agent universal translator between disparate agency datasets and GMP.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Cloud Functions</span>
+                            <span>React</span>
+                            <span>Zustand</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 5 -->
+                <a href="https://serve-dot-zipline.googleplex.com/hosting/d0e29ffa-19c9-49bb-a322-a561783dde67/" target="_blank" class="project-card" id="project-vogon">
+                    <div class="polaroid-image">
+                        <img src="assets/image4.png" alt="Vogon Agent">
+                    </div>
+                    <div class="project-info">
+                        <h3>Vogon Agent</h3>
+                        <p>AI data reviewer enforcing compliance on offline conversion data.</p>
+                        <div class="tags">
+                            <span>Gemini 3.0 Pro</span>
+                            <span>Data Validation</span>
+                            <span>Pandas</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 6 -->
+                <a href="https://screencast.googleplex.com/cast/NTc0NzE3NDIxMzE1Njg2NHxlZDkyMzk3Ny05Yg" target="_blank" class="project-card" id="project-audience-manager">
+                    <div class="polaroid-image">
+                        <img src="assets/image6.png" alt="DV360 Audience Manager">
+                    </div>
+                    <div class="project-info">
+                        <h3>DV360 Audience Manager</h3>
+                        <p>High-performance microservice utilizing Data Manager API for secure first-party data ingestion.</p>
+                        <div class="tags">
+                            <span>FastAPI</span>
+                            <span>Python 3.9</span>
+                            <span>OAuth 2.0</span>
+                            <span>Cloud Run</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content" id="footer-container">
+            <p>© 2026 Ashley Ngo. Built with precision.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
